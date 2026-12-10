@@ -527,3 +527,10 @@ footer{background:var(--dk);padding:24px var(--mg);display:flex;align-items:cent
 
 .cal-card{background:#fff}
 .cal-ph-n{color:#2B3557}
+
+/* Selector de idioma */
+.lang{position:absolute;right:var(--mg);top:50%;transform:translateY(-50%);display:flex;gap:0;font-family:'Inter',sans-serif;font-weight:600;font-size:12px;line-height:1;letter-spacing:.08em}
+.lang a{color:#2B3557;opacity:.55;padding:12px 6px;text-decoration:none;border-radius:4px;transition:opacity .2s,color .2s}
+.lang a:hover{opacity:1}
+.lang a[aria-current="true"]{opacity:1;color:#CC6119}
+@media(max-width:600px){.lang{font-size:11px}.lang a{padding:12px 5px}}

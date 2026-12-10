@@ -59,7 +59,7 @@ if(rolesSection) roleObs.observe(rolesSection)
 ;(function(){
   if(!window.matchMedia('(max-width:600px)').matches) return
   const v=document.querySelector('.hero-video'); if(!v) return
-  const FR=Array.from({length:74},(_,i)=>'assets/frames/f'+String(i+1).padStart(3,'0')+'.jpg')
+  const FR=Array.from({length:74},(_,i)=>'/assets/frames/f'+String(i+1).padStart(3,'0')+'.jpg')
   const FPS=24, LOOP=3.083
   const c=document.createElement('canvas'); c.className='hero-video hero-canvas'; c.width=440; c.height=900; c.setAttribute('aria-hidden','true')
   v.parentNode.replaceChild(c,v)
