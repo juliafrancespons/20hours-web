@@ -534,3 +534,5 @@ footer{background:var(--dk);padding:24px var(--mg);display:flex;align-items:cent
 .lang a:hover{opacity:1}
 .lang a[aria-current="true"]{opacity:1;color:#CC6119}
 @media(max-width:600px){.lang{font-size:11px}.lang a{padding:12px 5px}}
+
+.hero-tag{text-wrap:balance}
