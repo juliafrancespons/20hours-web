@@ -102,7 +102,7 @@ No vendemos ni cedemos tus datos. Para poder prestar el servicio utilizamos prov
 - Calendly: herramienta para reservar la sesión. Trata los datos de la reserva.
 - GitHub (GitHub, Inc.): alojamiento de la web. Puede registrar datos técnicos de navegación, como la dirección IP.
 - IONOS: registro del dominio y servicio de correo electrónico. Trata los mensajes que intercambiamos.
-- Tally (Tally BV, Sint-Pietersnieuwstraat 11, 9000 Gent, Bélgica): herramienta de formularios donde se recogen las solicitudes para ser invitado. Según su política de privacidad, almacena los datos en servidores dentro de la Unión Europea. [REVISAR: Tally no publica el nombre ni la ubicación de sus subencargados.]
+- Tally (Tally BV, Sint-Pietersnieuwstraat 11, 9000 Gent, Bélgica): herramienta de formularios donde se recogen las solicitudes para ser invitado. Según su política de privacidad, almacena los datos en servidores dentro de la Unión Europea.
 
 También podremos comunicar datos a administraciones públicas, jueces y tribunales cuando exista una obligación legal.
 
