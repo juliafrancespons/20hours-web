@@ -99,7 +99,8 @@ Pasado ese tiempo, los datos se eliminan o se bloquean mientras puedan ser neces
 
 No vendemos ni cedemos tus datos. Para poder prestar el servicio utilizamos proveedores que actúan como encargados del tratamiento y solo tratan los datos siguiendo nuestras instrucciones:
 
-- Calendly: herramienta para reservar la sesión. Trata los datos de la reserva.
+- Cal.com (Cal.com, Inc., Estados Unidos): herramienta para reservar la sesión. Trata los datos que introduces al reservar: nombre, correo electrónico y respuestas a las preguntas de la reserva.
+- Google (Google LLC): la reserva se sincroniza con Google Calendar y genera un enlace de Google Meet, por lo que Google recibe los datos necesarios del evento (como tu nombre, tu correo y la fecha y la hora). [REVISAR: confirma que la cuenta de Google usada es de Google Workspace y no una cuenta personal.]
 - GitHub (GitHub, Inc.): alojamiento de la web. Puede registrar datos técnicos de navegación, como la dirección IP.
 - IONOS: registro del dominio y servicio de correo electrónico. Trata los mensajes que intercambiamos.
 - Tally (Tally BV, Sint-Pietersnieuwstraat 11, 9000 Gent, Bélgica): herramienta de formularios donde se recogen las solicitudes para ser invitado. Según su política de privacidad, almacena los datos en servidores dentro de la Unión Europea.
@@ -108,7 +109,7 @@ También podremos comunicar datos a administraciones públicas, jueces y tribuna
 
 ### 5. Transferencias internacionales
 
-Algunos de estos proveedores tienen su sede o sus servidores en Estados Unidos. Esas transferencias se realizan con las garantías que exige el RGPD: la adhesión del proveedor al Marco de Privacidad de Datos UE-EE. UU. o la firma de cláusulas contractuales tipo de la Comisión Europea. Tally almacena los datos en la Unión Europea y, según sus condiciones, solo permite transferencias fuera del Espacio Económico Europeo a países con decisión de adecuación de la Comisión Europea o mediante cláusulas contractuales tipo. Puedes pedirnos más información en juliafrances@20hoursagency.com.
+Algunos de estos proveedores tienen su sede o sus servidores en Estados Unidos. Esas transferencias se realizan con las garantías que exige el RGPD: la adhesión del proveedor al Marco de Privacidad de Datos UE-EE. UU. o la firma de cláusulas contractuales tipo de la Comisión Europea. Cal.com, Inc. es una empresa estadounidense y trata los datos en Estados Unidos; según su política de privacidad, está adherida al Marco de Privacidad de Datos UE-EE. UU. y, cuando este no cubre una transferencia, aplica las cláusulas contractuales tipo de la Comisión Europea. Google LLC indica en su web que también está adherida a ese marco y que aplica cláusulas contractuales tipo cuando es necesario. Tally almacena los datos en la Unión Europea y, según sus condiciones, solo permite transferencias fuera del Espacio Económico Europeo a países con decisión de adecuación de la Comisión Europea o mediante cláusulas contractuales tipo. Puedes pedirnos más información en juliafrances@20hoursagency.com.
 
 ### 6. Tus derechos
 
@@ -138,9 +139,14 @@ Las cookies son pequeños archivos que un sitio web guarda en tu dispositivo par
 
 Esta web no utiliza cookies de analítica, de publicidad ni de seguimiento propias, y no instala ningún píxel de redes sociales.
 
-La única excepción es el calendario de reservas de Calendly. El calendario se carga al llegar a la sección de reserva. Al cargarse, Calendly puede guardar cookies propias necesarias para que la reserva funcione, según su política de cookies.
+La única excepción es el calendario de reservas de Cal.com. Para evitar instalar cookies sin tu permiso, el calendario no se carga automáticamente: solo se carga cuando pulsas el botón para verlo. Si no lo cargas, no se instala ninguna.
 
-- Calendly (Calendly LLC): cookies técnicas y de sesión del calendario de reservas. Se instalan cuando se carga el calendario de reservas. Duración y detalle según la política de cookies de Calendly (calendly.com/legal/cookie-policy).
+Al cargarlo, según hemos comprobado, se guarda lo siguiente en tu navegador:
+
+- __cf_bm: cookie técnica de seguridad de Cloudflare, que protege el servicio frente a robots automáticos. Se instala al cargar el calendario y caduca a los 30 minutos.
+- uid y reserverUid: cookie y dato del almacenamiento local de Cal.com. Se guardan al elegir una hora y sirven para identificar de forma aleatoria tu reserva mientras la completas. La cookie se borra al cerrar el navegador. [REVISAR: confirma con Cal.com la finalidad y la duración exactas de uid y reserverUid.]
+
+Son cookies técnicas, necesarias para que la reserva funcione. No hemos detectado ninguna cookie de publicidad ni de analítica. Más información en la política de privacidad de Cal.com (cal.com/privacy).
 
 ### 3. Cómo gestionar o eliminar las cookies
 
@@ -150,4 +156,4 @@ Puedes permitir, bloquear o eliminar las cookies desde los ajustes de tu navegad
 
 Si añadimos herramientas nuevas que usen cookies (por ejemplo, analítica), actualizaremos este documento y te pediremos tu consentimiento antes de instalarlas.
 
-Última actualización: 9 de diciembre de 2026.
+Última actualización: 11 de diciembre de 2026.

@@ -106,43 +106,22 @@ if(rolesSection) roleObs.observe(rolesSection)
   const h=location.hash.slice(1); if(['aviso-legal','privacidad','cookies'].includes(h)) open(h,false)
 })()
 
-// Calendario: se carga solo, al acercarse a la sección de reserva
+// Calendario (Cal.com): solo se carga al pulsar el botón, o un botón "Reserva..." de la página.
+// Al abrir la página no se hace ninguna petición a cal.com.
 ;(function(){
-  const card=document.getElementById('cal-card')
-  if(!card) return
+  const card=document.getElementById('cal-card'), ph=document.getElementById('cal-ph')
+  if(!card||!ph||!card.dataset.cal) return
   let done=false
-  function fallback(){
-    const ph=document.getElementById('cal-ph')
-    if(!ph||ph.querySelector('.cal-alt')) return
-    const a=document.createElement('a')
-    a.className='hero-btn cal-alt';a.href=card.dataset.calendly;a.target='_blank';a.rel='noopener'
-    a.textContent='Reservar en Calendly'
-    ph.insertBefore(a,ph.querySelector('.cal-ph-n'))
-    card.classList.remove('loaded')
-  }
   function load(){
     if(done) return; done=true
-    if(!card.dataset.calendly) return
-    const url=card.dataset.calendly+'?hide_gdpr_banner=1&background_color=ffffff&text_color=2b3557&primary_color=cc6119'
-    const box=document.createElement('div')
-    box.className='cal-frame'
-    card.appendChild(box)
-    const css=document.createElement('link')
-    css.rel='stylesheet';css.href='https://assets.calendly.com/assets/external/widget.css'
-    document.head.appendChild(css)
-    const s=document.createElement('script')
-    s.src='https://assets.calendly.com/assets/external/widget.js'
-    s.async=true
-    s.onload=()=>{
-      window.Calendly.initInlineWidget({url:url,parentElement:box})
-      card.classList.add('loaded')
-      const ph=document.getElementById('cal-ph');if(ph)ph.remove()
-    }
-    s.onerror=()=>{box.remove();fallback()}
-    // si en 10 s no hay calendario (bloqueador, red), enlace directo
-    setTimeout(()=>{if(!box.querySelector('iframe')) fallback()},10000)
-    document.body.appendChild(s)
+    const f=document.createElement('iframe')
+    f.src=card.dataset.cal
+    f.title=card.dataset.title||''
+    f.className='cal-frame'
+    card.classList.add('loaded')
+    ph.classList.add('after')
+    card.insertBefore(f,ph)
   }
-  // se carga nada más abrir la página, para que esté listo al llegar
-  if(document.readyState==='complete') setTimeout(load,300); else window.addEventListener('load',()=>setTimeout(load,300))
+  document.getElementById('cal-load').addEventListener('click',load)
+  document.querySelectorAll('a[href="#reserva"]').forEach(a=>a.addEventListener('click',load))
 })()
