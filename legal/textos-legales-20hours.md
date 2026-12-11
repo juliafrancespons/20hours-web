@@ -12,7 +12,7 @@ En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de servicios
 - Titular: Júlia Francés Pons (nombre comercial: 20 hours)
 - NIF: 23892509V
 - Domicilio: Carrer Séneca 5, 08006 Barcelona (España)
-- Correo electrónico: juliafrances@20hoursagency.com
+- Correo electrónico: julia@20hoursagency.com
 - Sitio web: 20hoursagency.com
 - Actividad: servicios de gestión de marca personal, contenido y representación para formadores y conferenciantes. Titular en régimen de trabajador autónomo.
 
@@ -44,7 +44,7 @@ Los textos, el diseño, el logotipo, la marca 20 hours, las imágenes, los víde
 
 Queda prohibida su reproducción, distribución, comunicación pública o transformación sin autorización previa y por escrito, salvo para los usos permitidos por la ley.
 
-El testimonio, el nombre y la imagen que aparecen en la sección de opiniones se publican con el consentimiento de la persona que los ha facilitado. Si alguien desea retirarlos, puede escribir a juliafrances@20hoursagency.com y se eliminarán.
+El testimonio, el nombre y la imagen que aparecen en la sección de opiniones se publican con el consentimiento de la persona que los ha facilitado. Si alguien desea retirarlos, puede escribir a julia@20hoursagency.com y se eliminarán.
 
 ### 5. Enlaces
 
@@ -56,7 +56,7 @@ Este aviso legal se rige por la legislación española. Para cualquier controver
 
 ### 7. Contacto
 
-Para cualquier duda sobre este aviso legal puedes escribir a juliafrances@20hoursagency.com.
+Para cualquier duda sobre este aviso legal puedes escribir a julia@20hoursagency.com.
 
 Última actualización: 9 de diciembre de 2026.
 
@@ -69,7 +69,7 @@ Para cualquier duda sobre este aviso legal puedes escribir a juliafrances@20hour
 - Responsable: Júlia Francés Pons (nombre comercial: 20 hours)
 - NIF: 23892509V
 - Domicilio: Carrer Séneca 5, 08006 Barcelona (España)
-- Correo electrónico de contacto y de ejercicio de derechos: juliafrances@20hoursagency.com
+- Correo electrónico de contacto y de ejercicio de derechos: julia@20hoursagency.com
 
 Esta política explica cómo tratamos tus datos personales de acuerdo con el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).
 
@@ -109,11 +109,11 @@ También podremos comunicar datos a administraciones públicas, jueces y tribuna
 
 ### 5. Transferencias internacionales
 
-Algunos de estos proveedores tienen su sede o sus servidores en Estados Unidos. Esas transferencias se realizan con las garantías que exige el RGPD: la adhesión del proveedor al Marco de Privacidad de Datos UE-EE. UU. o la firma de cláusulas contractuales tipo de la Comisión Europea. Cal.com, Inc. es una empresa estadounidense y trata los datos en Estados Unidos; según su política de privacidad, está adherida al Marco de Privacidad de Datos UE-EE. UU. y, cuando este no cubre una transferencia, aplica las cláusulas contractuales tipo de la Comisión Europea. Google LLC indica en su web que también está adherida a ese marco y que aplica cláusulas contractuales tipo cuando es necesario. Tally almacena los datos en la Unión Europea y, según sus condiciones, solo permite transferencias fuera del Espacio Económico Europeo a países con decisión de adecuación de la Comisión Europea o mediante cláusulas contractuales tipo. Puedes pedirnos más información en juliafrances@20hoursagency.com.
+Algunos de estos proveedores tienen su sede o sus servidores en Estados Unidos. Esas transferencias se realizan con las garantías que exige el RGPD: la adhesión del proveedor al Marco de Privacidad de Datos UE-EE. UU. o la firma de cláusulas contractuales tipo de la Comisión Europea. Cal.com, Inc. es una empresa estadounidense y trata los datos en Estados Unidos; según su política de privacidad, está adherida al Marco de Privacidad de Datos UE-EE. UU. y, cuando este no cubre una transferencia, aplica las cláusulas contractuales tipo de la Comisión Europea. Google LLC indica en su web que también está adherida a ese marco y que aplica cláusulas contractuales tipo cuando es necesario. Tally almacena los datos en la Unión Europea y, según sus condiciones, solo permite transferencias fuera del Espacio Económico Europeo a países con decisión de adecuación de la Comisión Europea o mediante cláusulas contractuales tipo. Puedes pedirnos más información en julia@20hoursagency.com.
 
 ### 6. Tus derechos
 
-Puedes ejercer en cualquier momento los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar el consentimiento que hayas dado, escribiendo a juliafrances@20hoursagency.com e indicando el derecho que quieres ejercer. Podemos pedirte una copia de tu documento de identidad si hay dudas sobre quién eres. Respondemos en el plazo máximo de un mes.
+Puedes ejercer en cualquier momento los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar el consentimiento que hayas dado, escribiendo a julia@20hoursagency.com e indicando el derecho que quieres ejercer. Podemos pedirte una copia de tu documento de identidad si hay dudas sobre quién eres. Respondemos en el plazo máximo de un mes.
 
 Si consideras que tus datos no se han tratado correctamente, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
 
@@ -150,7 +150,7 @@ Son cookies técnicas, necesarias para que la reserva funcione. No hemos detecta
 
 ### 3. Cómo gestionar o eliminar las cookies
 
-Puedes permitir, bloquear o eliminar las cookies desde los ajustes de tu navegador (Chrome, Safari, Firefox, Edge u otros). Ten en cuenta que, si las bloqueas, el calendario de reservas puede no funcionar. En ese caso puedes escribirnos a juliafrances@20hoursagency.com para acordar la sesión.
+Puedes permitir, bloquear o eliminar las cookies desde los ajustes de tu navegador (Chrome, Safari, Firefox, Edge u otros). Ten en cuenta que, si las bloqueas, el calendario de reservas puede no funcionar. En ese caso puedes escribirnos a julia@20hoursagency.com para acordar la sesión.
 
 ### 4. Cambios en esta política
 

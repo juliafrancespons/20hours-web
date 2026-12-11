@@ -37,7 +37,7 @@ Para cambiar de firma al escribir un correo: icono de la pluma (**Insertar firma
 
 ## Notas
 
-- El correo que aparece es `juliafrances@20hoursagency.com`.
+- El correo que aparece es `julia@20hoursagency.com`.
 - Los logos y colores salen de los brand books de 20 hours (índigo `#2B3557`, crema `#F9F7F2`) y de Trayectorias (oliva `#314A36`, crema).
 - Gmail no carga fuentes de marca (Inter, Montserrat): se ve Arial o Helvetica. Los colores y los logos sí se mantienen.
 - Trayectorias aún no tiene URL ni correo propios del podcast: la firma lleva el correo de Júlia y no lleva enlace. Cuando existan, se añaden.
