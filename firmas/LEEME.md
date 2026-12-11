@@ -2,16 +2,18 @@
 
 Dos firmas para pegar en Gmail:
 
-- `firma-20hours.html`: con el logo de 20 Hours y el enlace a 20hoursagency.com.
-- `firma-trayectorias.html`: solo texto, sin logo ni enlace a la agencia.
+- `firma-20hours.html`: con el logo de 20 hours (colores índigo y crema) y el enlace a 20hoursagency.com.
+- `firma-trayectorias.html`: con el logo de Trayectorias (oliva y crema). Sin logo de 20 hours, sin enlace a la agencia y sin servicios.
 
-La imagen del logo no va dentro de los archivos: se carga desde
-`https://20hoursagency.com/assets/firma/logo-20hours.png`. Tiene que estar publicada para que se vea.
+Las imágenes no van dentro de los archivos: se cargan desde
+`https://20hoursagency.com/assets/firma/logo-20hours.png` y `.../logo-trayectorias.png`. Tienen que estar publicadas para que se vean.
 
 ## Antes de empezar
 
-1. Comprueba que la imagen se abre en el navegador: https://20hoursagency.com/assets/firma/logo-20hours.png
-   Si da error 404, la web aún no está publicada con los cambios.
+1. Comprueba que las dos imágenes se abren en el navegador:
+   - https://20hoursagency.com/assets/firma/logo-20hours.png
+   - https://20hoursagency.com/assets/firma/logo-trayectorias.png
+   Si dan error 404, la web aún no está publicada con los cambios.
 
 ## Instalar cada firma en Gmail
 
@@ -19,9 +21,9 @@ La imagen del logo no va dentro de los archivos: se carga desde
 2. Pulsa Ctrl+A y luego Ctrl+C (selecciona y copia solo la firma).
 3. En Gmail, pulsa la rueda de ajustes y elige **Ver todos los ajustes**.
 4. En la pestaña **General**, baja hasta **Firma** y pulsa **Crear**.
-5. Ponle nombre (`20 Hours` o `Trayectorias`) y, en el cuadro de texto, pulsa Ctrl+V.
+5. Ponle nombre (`20 hours` o `Trayectorias`) y, en el cuadro de texto, pulsa Ctrl+V.
 6. En **Valores predeterminados de firma**, elige cuál se usa en correos nuevos y cuál en respuestas
-   (por ejemplo, `20 Hours` en nuevos y `Trayectorias` en respuestas a invitados).
+   (por ejemplo, `20 hours` en nuevos y `Trayectorias` en respuestas a invitados).
 7. Baja hasta el final y pulsa **Guardar cambios**.
 8. Repite con la otra firma.
 
@@ -30,10 +32,12 @@ Para cambiar de firma al escribir un correo: icono de la pluma (**Insertar firma
 ## Si algo no se ve bien
 
 - **La imagen sale rota:** revisa el punto 1 de "Antes de empezar". Si la URL abre bien, borra la firma y vuelve a pegarla.
-- **Se ve distinto en modo oscuro:** es normal que Gmail cambie los colores del texto. El logo lleva fondo crema, así que se lee igual.
+- **Se ve distinto en modo oscuro:** es normal que Gmail cambie los colores del texto. Los logos llevan fondo crema, así que se leen igual.
 - **Cambiar el correo o el cargo:** edita el `.html` con un editor de texto, busca el texto y cámbialo, y vuelve a pegar.
 
 ## Notas
 
 - El correo que aparece es `juliafrances@20hoursagency.com`.
-- Trayectorias no tiene logo ni URL oficial en el proyecto, así que esa firma es solo texto. Si hay URL del podcast, se puede añadir.
+- Los logos y colores salen de los brand books de 20 hours (índigo `#2B3557`, crema `#F9F7F2`) y de Trayectorias (oliva `#314A36`, crema).
+- Gmail no carga fuentes de marca (Inter, Montserrat): se ve Arial o Helvetica. Los colores y los logos sí se mantienen.
+- Trayectorias aún no tiene URL ni correo propios del podcast: la firma lleva el correo de Júlia y no lleva enlace. Cuando existan, se añaden.
